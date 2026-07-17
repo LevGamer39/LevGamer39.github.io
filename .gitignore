@@ -22,10 +22,6 @@ ollama_models/
 # Continue
 .continue/
 
-# Cursor (если когда-нибудь попробуешь)
-.cursor/
-.cursorignore
-
 # Aider
 .aider/
 .aider*
