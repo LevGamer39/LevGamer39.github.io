@@ -624,5 +624,29 @@ document.addEventListener('DOMContentLoaded', function() {
     if (statusMessage) {
       statusMessage.style.display = 'none';
     }
+    }
+  const telegramLink = document.getElementById("telegram-link");
+
+  if (telegramLink) {
+
+    telegramLink.addEventListener("click", function (e) {
+
+      e.preventDefault();
+
+      const formCard = document.querySelector(".contact-card");
+
+      formCard.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+
+      formCard.classList.remove("ping");
+
+      void formCard.offsetWidth;
+
+      formCard.classList.add("ping");
+
+    });
+
   }
 });
