@@ -1,4 +1,4 @@
-﻿const IS_NEW_YEAR_MODE = false; 
+﻿const IS_NEW_YEAR_MODE = true; 
 if (IS_NEW_YEAR_MODE) {
 	const snowCanvas = document.createElement('canvas');
 	snowCanvas.id = 'snow-canvas';
